@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-ast-grep",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -27,5 +27,16 @@
     "bundle": "bb plugin build .",
     "test": "node --test test/ast-grep.test.ts",
     "smoke": "node scripts/smoke-cwd.mjs"
+  },
+  "keywords": [
+    "bb-plugin",
+    "ast-grep",
+    "structural-search",
+    "code-search",
+    "refactoring",
+    "ast"
+  ],
+  "bbMarketplace": {
+    "category": "code-and-reviews"
   }
 }
